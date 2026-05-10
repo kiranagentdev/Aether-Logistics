@@ -1,0 +1,12 @@
+# Environments
+aether_env/
+__pycache__/
+
+# Large Data & Models (Crucial for privacy)
+source_documents/
+data/
+adapters/
+Aether-Logistics-Final/
+
+# OS files
+.DS_Store
